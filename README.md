@@ -7,7 +7,7 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-vishnuvardhanburri.in-0ea5e9?style=for-the-badge&labelColor=0d1117)](https://www.vishnuvardhanburri.in/)
-[![XAVIRA](https://img.shields.io/badge/🏢_XAVIRA-xaviratechlabs.com-0284c7?style=for-the-badge&labelColor=0d1117)](https://xaviratechlabs.com)
+[![VARDHAN](https://img.shields.io/badge/🏢_VARDHAN-vardhaantechnologies.com-0284c7?style=for-the-badge&labelColor=0d1117)](https://xaviratechlabs.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://linkedin.com/in/vishnuvardhanburri)
 [![Book a Call](https://img.shields.io/badge/📅_Book_15min-cal.com-00B4D8?style=for-the-badge&labelColor=0d1117)](https://cal.com/vishnuvardhanburri/15min)
 
