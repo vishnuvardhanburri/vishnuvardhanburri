@@ -190,7 +190,7 @@ print(me.quote())
 ## 🏢 Experience
 
 ```
-🏢  XAVIRA Technologies     Founder, CEO & Principal Architect     2024 – Present
+🏢  Vardhan Technologies     Founder, CEO & Principal Architect     2024 – Present
     Premier Engineering Intelligence & Systems Architecture firm
     → AI infrastructure for venture-backed startups
 
