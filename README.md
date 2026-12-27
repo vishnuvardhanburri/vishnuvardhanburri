@@ -206,7 +206,7 @@ print(me.quote())
 🚀  Ripan Technologies       Software Developer Intern              2024
     API optimization — 30% response time improvement
 
-🎓  The Apollo University    B.Tech CSE (Cybersecurity)            2021 – 2025
+🎓  The Apollo University    B.Tech CSE (Cybersecurity)            2023 – 2027
     GPA: 9.59 / 10
 ```
 
